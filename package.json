@@ -17,7 +17,7 @@
     "./package.json": "./package.json"
   },
   "engines": {
-    "node": ">=20"
+    "node": "26.x"
   },
   "type": "commonjs",
   "types": "types/index.d.ts",
@@ -77,16 +77,16 @@
   },
   "homepage": "https://github.com/melroy89/fastify-mariadb#readme",
   "dependencies": {
-    "fastify-plugin": "^6.0.0",
-    "mariadb": "^3.5.4"
+    "fastify-plugin": "^6.0.1",
+    "mariadb": "^3.5.5"
   },
   "devDependencies": {
-    "@types/node": "^26.0.1",
+    "@types/node": "^26.6.11",
     "c8": "^12.0.0",
-    "eslint": "^9.17.0",
-    "fastify": "^5.0.0",
-    "neostandard": "^0.13.0",
-    "tstyche": "^7.0.0"
+    "eslint": "^10.16.0",
+    "fastify": "^5.12.8",
+    "neostandard": "^0.14.1",
+    "tstyche": "^7.2.5"
   },
   "publishConfig": {
     "access": "public"

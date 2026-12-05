@@ -13,7 +13,7 @@ The public npm package is [@melroy89/fastify-mariadb](https://www.npmjs.com/pack
 npm install @melroy89/fastify-mariadb
 ```
 
-This version supports Fastify 5 and requires Node.js 20 or newer, as required by the MariaDB connector.
+This version supports Fastify 5 and requires Node.js 26 LTS.
 The test suite runs against MariaDB 13.0.2 (rolling) and 12.3.3 (LTS).
 
 ## Promise API

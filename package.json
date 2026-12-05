@@ -17,7 +17,7 @@
     "./package.json": "./package.json"
   },
   "engines": {
-    "node": "26.x"
+    "node": ">=24"
   },
   "type": "commonjs",
   "types": "types/index.d.ts",

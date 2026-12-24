@@ -1,11 +1,18 @@
-# @melroy89/fastify-mariadb
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/wordmark-dark.svg">
+    <img src="docs/wordmark-light.svg" alt="Fastify MariaDB" width="410">
+  </picture>
+</p>
 
-[![CI](https://github.com/melroy89/fastify-mariadb/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/melroy89/fastify-mariadb/actions/workflows/ci.yml)
-[![NPM version](https://img.shields.io/npm/v/%40melroy89%2Ffastify-mariadb.svg?style=flat)](https://www.npmjs.com/package/@melroy89/fastify-mariadb)
+<p align="center">Share a MariaDB connection pool across your Fastify routes.</p>
 
-Fastify plugin for the official [MariaDB Connector/Node.js](https://github.com/mariadb-corporation/mariadb-connector-nodejs). It shares a pool or connection through `fastify.mariadb` and closes it when Fastify closes.
+<p align="center">
+  <a href="https://github.com/melroy89/fastify-mariadb/actions/workflows/ci.yml"><img src="https://github.com/melroy89/fastify-mariadb/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="https://www.npmjs.com/package/@melroy89/fastify-mariadb"><img src="https://img.shields.io/npm/v/%40melroy89%2Ffastify-mariadb.svg?style=flat" alt="NPM version"></a>
+</p>
 
-The public npm package is [@melroy89/fastify-mariadb](https://www.npmjs.com/package/@melroy89/fastify-mariadb).
+[**@melroy89/fastify-mariadb**](https://www.npmjs.com/package/@melroy89/fastify-mariadb) exposes the official [MariaDB Connector/Node.js](https://github.com/mariadb-corporation/mariadb-connector-nodejs) through `fastify.mariadb`. Use the default pool or a single connection with either promises or callbacks. The plugin closes the pool or connection when Fastify shuts down.
 
 ## Install
 

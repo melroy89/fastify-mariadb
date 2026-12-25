@@ -35,7 +35,7 @@ for (const mode of modes) {
     }
     t.assert.strictEqual(db.kind, `${mode.promise ? 'promise' : 'callback'}-${mode.type}`)
     t.assert.strictEqual(typeof db.format, 'undefined')
-    t.assert.strictEqual(db.escape("o'brien"), "'o\\'brien'")
+    t.assert.strictEqual(db.escape("o'brien"), "'o''brien'")
     t.assert.strictEqual(db.escapeId('table.name'), '`table.name`')
 
     const query = mode.promise

@@ -1,6 +1,6 @@
 {
   "name": "@melroy89/fastify-mariadb",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Fastify MariaDB connection plugin",
   "main": "index.js",
   "exports": {

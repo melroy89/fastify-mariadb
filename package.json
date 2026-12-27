@@ -86,7 +86,7 @@
     "eslint": "^10.16.0",
     "fastify": "^5.12.8",
     "neostandard": "^0.14.1",
-    "tstyche": "^7.2.5"
+    "tstyche": "^8.0.0"
   },
   "publishConfig": {
     "access": "public"

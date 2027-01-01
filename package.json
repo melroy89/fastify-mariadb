@@ -34,7 +34,7 @@
     "mariadb": "docker run -d -p 3306:3306 -e MARIADB_ALLOW_EMPTY_ROOT_PASSWORD=yes -e MARIADB_DATABASE=test --rm mariadb:13.0.2",
     "test": "npm run test:unit && npm run test:typescript",
     "test:unit": "c8 --100 node --test",
-    "test:typescript": "tstyche"
+    "test:typescript": "tstyche --target \">=6.0 <8.0\""
   },
   "repository": {
     "type": "git",
@@ -81,12 +81,12 @@
     "mariadb": "^3.5.6"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "c8": "^12.0.0",
-    "eslint": "^10.16.0",
-    "fastify": "^5.12.8",
-    "neostandard": "^0.14.1",
-    "tstyche": "^7.2.5"
+    "eslint": "^10.17.0",
+    "fastify": "^5.12.10",
+    "neostandard": "^0.14.2",
+    "tstyche": "^8.0.0"
   },
   "publishConfig": {
     "access": "public"
